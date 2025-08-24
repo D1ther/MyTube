@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}MyTube{% endblock %}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'default/css/exmples/main.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <button class="menu-btn" id="menuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="logo">
+                <i class="fab fa-youtube"></i>
+                <span>MyTube</span>
+            </div>
+        </div>
+        
+        <div class="header-center">
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Пошук">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="header-right">
+            <button class="icon-btn">
+                <i class="fas fa-video"></i>
+            </button>
+            <button class="icon-btn">
+                <i class="fas fa-bell"></i>
+            </button>
+            <div class="profile-btn">
+                <img src="https://via.placeholder.com/32x32" alt="Profile">
+            </div>
+        </div>
+    </header>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-section">
+            <a href="#" class="sidebar-link active">
+                <i class="fas fa-home"></i>
+                <span>Головна</span>
+            </a>
+            <a href="#" class="sidebar-link">
+                <i class="fas fa-compass"></i>
+                <span>Огляд</span>
+            </a>
+            <a href="#" class="sidebar-link">
+                <i class="fas fa-play"></i>
+                <span>Shorts</span>
+            </a>
+            <a href="#" class="sidebar-link">
+                <i class="fas fa-tv"></i>
+                <span>Підписки</span>
+            </a>
+        </div>
+        
+        <div class="sidebar-section">
+            <a href="#" class="sidebar-link">
+                <i class="fas fa-history"></i>
+                <span>Історія</span>
+            </a>
+            <a href="#" class="sidebar-link">
+                <i class="fas fa-play-circle"></i>
+                <span>Ваші відео</span>
+            </a>
+            <a href="#" class="sidebar-link">
+                <i class="fas fa-clock"></i>
+                <span>Переглянути пізніше</span>
+            </a>
+            <a href="#" class="sidebar-link">
+                <i class="fas fa-thumbs-up"></i>
+                <span>Вподобані відео</span>
+            </a>
+        </div>
+    </aside>
+
+    <main class="main-content" id="mainContent">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <script src="{% static 'default/js/examples/main.js' %}"></script>
+    {% block scripts %}{% endblock %}
+</body>
+</html>

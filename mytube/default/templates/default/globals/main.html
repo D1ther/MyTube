@@ -1,1 +1,21 @@
-Hello
+{% extends 'default/examples/index.html' %}
+
+{% block title %}MyTube - Головна{% endblock %}
+
+{% block content %}
+<div class="content-wrapper">
+    <div class="categories">
+        <button class="category-btn active">Усі</button>
+        <button class="category-btn">Ігри</button>
+        <button class="category-btn">Музика</button>
+        <button class="category-btn">Фільми</button>
+        <button class="category-btn">Спорт</button>
+        <button class="category-btn">Новини</button>
+        <button class="category-btn">Навчання</button>
+        <button class="category-btn">Технології</button>
+    </div>
+
+    <div class="videos-grid">
+    </div>
+</div>
+{% endblock %}
